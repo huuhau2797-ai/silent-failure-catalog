@@ -1,0 +1,28 @@
+# Silent Failure Catalog
+
+A catalog of silent failures: tools that report success but produce wrong results.
+
+[Đọc bản tiếng Việt](README.vi.md)
+
+## Why this exists
+
+This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
+
+## What's inside
+
+- Failure modes where a tool reports success but the result is wrong or empty.
+- The fresh-evidence check that catches each one.
+
+Full content: [docs/principles.md](docs/principles.md).
+
+## How to use it
+
+Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+
+## Status
+
+First public edition, content filled and translated from the Vietnamese original. Topics: silent-failure, reliability, debugging.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
